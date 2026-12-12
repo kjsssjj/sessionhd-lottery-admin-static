@@ -1,0 +1,1 @@
+window._CCSettings={platform:"web-mobile",groupList:["default","hero","block"],collisionMatrix:[[false],[false,false,true],[false,true,false]],hasResourcesBundle:false,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:"db://assets/scene/game.fire",orientation:"",jsList:[],bundleVers:{internal:"803f8",main:"0b801"}};
